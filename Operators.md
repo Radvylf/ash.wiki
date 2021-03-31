@@ -10,6 +10,8 @@
 |   |Prepend
 |`→`|Logical `N_0 AND NOT N_1`
 |   |Append
+|`⟨`|Min
+|`⟩`|Max
 |`⌈`|Ceiling
 |   |Final item
 |`⌉`|Round
@@ -18,9 +20,6 @@
 |   |First item
 |`⌋`|Truncate (to integer)
 |   |All items after first
-|`⟨`|Min
-|`⟩`|Max
-|`ø`|Null array
 |`∞`|Infinity
 |`↕`|Group digits
 |   |Group items
@@ -30,14 +29,15 @@
 |`⌐`|Reciprocal
 |   |Reverse
 |`¬`|Logical NOT
+|`¦`|Code point
+|`∂`|Fractional part
+|   |Sort (min -> max)
+|`∫`|Is alphanumerical
+|   |Cumulative sum
+|`Δ`|Distance
 |`∂`|To alpha
 |   |Is alpha
 |   |Array delta
-|`∫`|Fractional part
-|   |Is alphanumerical
-|   |Cumulative sum
-|`Δ`|Distance
-|`¦`|Code point
 |`≡`|Conditional (`0n` or `1n`)
 |`≠`|Not identical
 |`≤`|Less than or equal
@@ -247,22 +247,39 @@
 |   |Join with space
 |`ż`|Is integer
 |`Ạ`|All (dynamic)
+|   |If
 |`Ḅ`|Partition (dynamic)
+|   |Run if `random() < N_0`
 |`Ḍ`|Dictionary map (dynamic)
+|   |For `[0, n)` (return from final iteration)
 |`Ḥ`|Find (dynamic)
+|   |For `[1, n]`
 |`Ị`|Find index (dynamic)
+|   |For `[0, n)`
 |`Ḳ`|Map (dynamic)
+|   |While (return iteration count)
 |`Ḷ`|Filter (dynamic)
+|   |Filter over `[0, n)`
 |`Ṃ`|Multidimensional map (dynamic)
+|   |For `[0, n]`
 |`Ṇ`|None (dynamic)
+|   |If not
+|`Ọ`|While
 |`Ṛ`|Reduce (dynamic)
+|   |If positive
 |`Ṣ`|Some (dynamic)
 |`Ṭ`|Sort with comparator (dynamic)
+|   |While not identical
 |`Ụ`|Sort (min -> max) (dynamic)
+|   |While (decrement counter)
 |`Ṿ`|Sort (max -> min) (dynamic)
+|   |While (increment counter)
 |`Ẉ`|Zipwith (dynamic)
+|   |For `[n, N]`
 |`Ỵ`|Apply to one item (dynamic)
+|   |For `[n, N)`
 |`Ẓ`|Zipmap (dynamic)
+|   |Run as monad
 |`↵`|Newline
 |`⁽`|Nth program input
 |`⁾`|Nth argument
