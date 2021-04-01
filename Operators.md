@@ -179,7 +179,7 @@
 |`z`|`[I_Part, F_Part]`
 |   |Split
 |   |Join
-|`|`|Logical OR
+|`\|`|Logical OR
 |`~`|Bitwise NOT
 |   |Rotate clockwise
 |`·`|Range `[0, N_0]`
