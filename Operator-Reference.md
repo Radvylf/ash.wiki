@@ -1,5 +1,3 @@
-## Reference
-
 |   |Description
 |:-:|:-
 |`↑`|Float power
