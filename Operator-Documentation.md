@@ -5,6 +5,10 @@ Dyadic. The `↑` operator has two purposes:
 - **Float power:** Takes two floats, and takes `N_0` to the power of `N_1`
 - **Remove item:** Takes a string or array, and an index, then removes the item at that index
 
+This operator can be referenced with `\fp\` or `\ri\`.
+
+**Details:**
+
 Float power takes an integer or float for its first argument, and casts it to a float. For its second argument, it takes either an integer, float, or string, which are cast to a float, or an array, in which case recursive vectorization is performed. Float power will ignore the sign of the first number. Here is a table for the results of float power, where `n` is any number between those on either side (with negative signs for clarity). The number on the left is the first input. A `...` represents the normal result of the operation.
 
 |           | `-Inf` |  `-n`  |  `-0`  |   `0`  |   `n`  |  `Inf` |
