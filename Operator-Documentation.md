@@ -3,7 +3,7 @@
 Dyadic. The `↑` operator has two purposes:
 
 - **Float power:** Takes two floats, and takes `N_0` to the power of `N_1`
-- **Remove item:** Takes a string or array, and an index, then removes the item at that index
+- **Remove item:** Takes a string or array, and removes a character or item
 
 This operator can be referenced with `\fp\` or `\ri\`.
 
@@ -20,3 +20,16 @@ Float power takes an integer or float for its first argument, and casts it to a 
 | **`Inf`** | `0`    | `0`    | `1`    | `1`    | `Inf`  | `Inf`  |
 
 Remove item takes a string or array for its first argument. For its second argument, it takes an integer, float, or string, which are cast to an integer, or an array of indices, in which case each item is cast to an integer (shallowly) and items at all indices in the list are removed simultaneously.
+
+## `↓`
+
+Triadic. The `↓` operator has two purposes:
+
+- **Rational power:** Takes a number, a numerator, and a denominator, and raises the first number to a fractional power
+- **Insert:** Takes a string or array, and inserts a substring or individual item
+
+This operator can be referenced with `\rp\` or `\ii\`.
+
+**Details:**
+
+Rational power takes an integer or float for its first argument. This determines the type of the output.
