@@ -32,4 +32,36 @@ This operator can be referenced with `\rp\` or `\ii\`.
 
 **Details:**
 
-Rational power takes an integer or float for its first argument. This determines the type of the output.
+Rational power takes an integer or float for its first argument. It also takes two integers as the numerator and denominator. These can be recursively vectorized. This operator is a shorthand for `QP`.
+
+Insert takes a string or array for its first argument. For its second argument, it takes an integer, float, or string, which are cast to an integer, or an array of indices, in which case each item is cast to an integer (shallowly) and items are inserted at all indicies simultaneously.
+
+## `←`
+
+Dyadic. The `←` operator has two purposes:
+
+- **Range `[n, n)`:** Takes two numbers, and returns a range between them
+- **Prepend:** Takes a string or array, and prepends a substring or item
+
+This operator can be referenced with `\rn\` or `\pi\`.
+
+**Details:**
+
+Range `[n, n)` takes an integer or float for both arguments. If they are different number types, both are cast to floats. If the second input is an array, this operator will recursively vectorize.
+
+Prepend takes a string or array as its first argument. If the first argument is a string, the second argument is cast to a string and inserted at the beginning of the first string. Otherwise, it is inserted at the beginning of the array unaffected.
+
+## `→`
+
+Dyadic. The `→` operator has two purposes:
+
+- **Range `[n, n]`:** Takes two numbers, and returns a range between them
+- **Prepend:** Takes a string or array, and appends a substring or item
+
+This operator can be referenced with `\rni\` or `\ai\`.
+
+**Details:**
+
+Range `[n, n]` takes an integer or float for both arguments. If they are different number types, both are cast to floats. If the second input is an array, this operator will recursively vectorize.
+
+Append takes a string or array as its first argument. If the first argument is a string, the second argument is cast to a string and appended to the first string. Otherwise, it is inserted after the final item of the array unaffected.
