@@ -65,3 +65,7 @@ This operator can be referenced with `\rni\` or `\ai\`.
 Range `[n, n]` takes an integer or float for both arguments. If they are different number types, both are cast to floats. If the second input is an array, this operator will recursively vectorize.
 
 Append takes a string or array as its first argument. If the first argument is a string, the second argument is cast to a string and appended to the first string. Otherwise, it is inserted after the final item of the array unaffected.
+
+## `
+
+unfinished
